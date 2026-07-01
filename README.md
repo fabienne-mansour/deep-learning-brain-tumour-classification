@@ -99,3 +99,22 @@ These categories represent distinct clinical conditions that require accurate di
 | **Total** | **All classes** | **2,870** | **394** | **3,264** |
 
 The dataset shows a mild class imbalance, with fewer No Tumour samples than the tumour classes. This may affect model performance and should be considered during model evaluation. 
+
+### 2.5 Data Splitting
+
+The dataset was divided into training, validation, and testing subsets. A validation split was used during model training to monitor performance and reduce overfitting, while the independent test set was reserved for the final model evaluation.
+
+### 2.6 Image Preprocessing and Data Augmentation
+
+Before training, all MRI images were resized to **224 × 224** pixels and normalized by scaling pixel values to the range **[0, 1]**.
+
+To improve model generalization and increase image diversity, the following data augmentation techniques were applied:
+
+- Rotation
+- Zoom
+- Width and height shifts
+- Horizontal flipping
+
+These transformations expose the model to realistic image variations while preserving the underlying anatomical structures.
+
+These preprocessing steps ensured that all images were presented in a consistent format before model training.
