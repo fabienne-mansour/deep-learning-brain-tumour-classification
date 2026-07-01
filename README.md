@@ -89,8 +89,6 @@ These categories represent distinct clinical conditions that require accurate di
 
 ### 2.4 Dataset Distribution 
 
-### 2.4 Dataset Distribution
-
 | Class | Description | Training | Testing | Total |
 |:------|:------------|---------:|--------:|-------:|
 | Glioma Tumour | Malignant brain tumour | 826 | 100 | 926 |
