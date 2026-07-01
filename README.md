@@ -80,6 +80,7 @@ No manual dataset organization is required.
 ### 2.3 MRI Classes 
 
 The dataset consists of four classes:
+
 •	Glioma Tumor 
 •	Meningioma Tumor 
 •	No Tumor (Healthy) 
