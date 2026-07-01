@@ -3,7 +3,16 @@ A deep learning workflow for multiclass brain MRI classification using Convoluti
 
 This project investigates how different deep learning strategies influence classification performance, model generalization, and interpretability in brain MRI classification.
 
-**Tools:** Python, TensorFlow, Keras, NumPy, Pandas, Matplotlib, scikit-learn, OpenCV, Pillow (PIL), Google Colab.
+**Tools:** **Python**, **TensorFlow**, **Keras**, **NumPy**, **Pandas**, **Matplotlib**, **scikit-learn**, **OpenCV**, **Pillow (PIL)**, **Google Colab**.
+
+##  Project Highlights
+
+-  Multiclass brain MRI classification
+-  Transfer learning with VGG16
+-  Progressive fine-tuning and model optimization
+-  Comparative evaluation of deep learning models
+-  Grad-CAM explainability
+-  Clinical AI perspective
 
 ---
 
@@ -28,9 +37,11 @@ This project investigates how different deep learning strategies influence class
 ## 1. Project Overview 
 
 ### 1.1 Clinical Motivation 
+
 Brain tumours are among the most complex neurological diseases to diagnose, requiring accurate interpretation of magnetic resonance imaging (MRI) scans to differentiate between tumour types and healthy brain tissue. Recent advances in deep learning have shown significant potential for supporting radiologists by automating image analysis and improving diagnostic reliability.
 
 ### 1.2 Project Objective 
+
 This project develops and evaluates a deep learning workflow for multiclass brain MRI classification, progressing from a baseline Convolutional Neural Network (CNN) to transfer learning with VGG16 and fine-tuning strategies. In addition to improving predictive performance, Grad-CAM explainability is incorporated to visualize the MRI regions that influence model predictions and promote more transparent and clinically interpretable decision-support systems.
 
 ### 1.3 Main Approaches Explored 
@@ -42,5 +53,5 @@ graph TD
     D --> E[Grad-CAM Explainability]
 ```
 
-This progressive workflow forms the foundation of the experimental evaluation presented throughout this project.
+This progressive workflow forms the foundation of the experimental evaluation presented in this project.
  
