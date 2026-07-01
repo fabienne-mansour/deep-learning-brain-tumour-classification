@@ -117,4 +117,4 @@ To improve model generalization and increase image diversity, the following data
 
 These transformations expose the model to realistic image variations while preserving the underlying anatomical structures.
 
-These preprocessing steps ensured that all images were presented in a consistent format before model training.
+These preprocessing steps ensured that all images were presented in a consistent format before model training. 
