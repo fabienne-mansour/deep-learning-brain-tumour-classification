@@ -79,14 +79,14 @@ No manual dataset organization is required.
 
 ### 2.3 MRI Classes 
 
-The dataset consists of four classes:
+| MRI Class | Clinical Description |
+|:----------|:---------------------|
+| **Glioma Tumour** | Malignant brain tumour |
+| **Meningioma Tumour** | Tumour arising from the meninges |
+| **No Tumour** | Healthy brain MRI |
+| **Pituitary Tumour** | Tumour of the pituitary gland |
 
-•	Glioma Tumor 
-•	Meningioma Tumor 
-•	No Tumor (Healthy) 
-•	Pituitary Tumor 
-
-These categories represent distinct clinical conditions that require accurate differentiation for appropriate diagnosis and treatment planning.
+These categories represent distinct clinical conditions that require accurate differentiation for appropriate diagnosis and treatment planning..
 
 ### 2.4 Dataset Distribution 
 
