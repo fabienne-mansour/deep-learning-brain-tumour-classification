@@ -64,3 +64,39 @@ The dataset used in this project is the **Brain Tumour MRI Dataset**, publicly a
 **Dataset:** https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri
 
 It contains labelled MRI images representing common brain tumour types together with healthy brain MRI scans, making it suitable for multiclass image classification tasks.
+
+### 2.2 Downloading the Dataset
+
+The notebook uses the Kaggle API to automatically download and extract the dataset in Google Colab.
+
+Before running the notebook:
+
+1. Download your **kaggle.json** API key from your Kaggle account (**Account** → **Create New API Token**).
+2. Upload the **kaggle.json** file when prompted in the notebook.
+3. The notebook automatically downloads, extracts, and prepares the dataset for training.
+
+No manual dataset organization is required.
+
+### 2.3 MRI Classes 
+
+The dataset consists of four classes:
+•	Glioma Tumor 
+•	Meningioma Tumor 
+•	No Tumor (Healthy) 
+•	Pituitary Tumor 
+
+These categories represent distinct clinical conditions that require accurate differentiation for appropriate diagnosis and treatment planning.
+
+### 2.4 Dataset Distribution 
+
+### 2.4 Dataset Distribution
+
+| Class | Description | Training | Testing | Total |
+|:------|:------------|---------:|--------:|-------:|
+| Glioma Tumour | Malignant brain tumour | 826 | 100 | 926 |
+| Meningioma Tumour | Tumour arising from the meninges | 822 | 115 | 937 |
+| No Tumour | Healthy brain MRI | 395 | 105 | 500 |
+| Pituitary Tumour | Tumour of the pituitary gland | 827 | 74 | 901 |
+| **Total** | **All classes** | **2,870** | **394** | **3,264** |
+
+The dataset shows a mild class imbalance, with fewer No Tumour samples than the tumour classes. This may affect model performance and should be considered during model evaluation.
