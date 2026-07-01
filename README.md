@@ -54,4 +54,13 @@ graph TD
 ```
 
 This progressive workflow forms the foundation of the experimental evaluation presented in this project.
- 
+
+## 2. Dataset 
+
+### 2.1 Dataset Source
+
+The dataset used in this project is the **Brain Tumour MRI Dataset**, publicly available on Kaggle.
+
+**Dataset:** https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri
+
+It contains labelled MRI images representing common brain tumour types together with healthy brain MRI scans, making it suitable for multiclass image classification tasks.
