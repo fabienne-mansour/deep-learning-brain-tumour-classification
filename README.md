@@ -98,4 +98,4 @@ These categories represent distinct clinical conditions that require accurate di
 | Pituitary Tumour | Tumour of the pituitary gland | 827 | 74 | 901 |
 | **Total** | **All classes** | **2,870** | **394** | **3,264** |
 
-The dataset shows a mild class imbalance, with fewer No Tumour samples than the tumour classes. This may affect model performance and should be considered during model evaluation.
+The dataset shows a mild class imbalance, with fewer No Tumour samples than the tumour classes. This may affect model performance and should be considered during model evaluation. 
