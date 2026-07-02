@@ -158,16 +158,13 @@ This project systematically investigates different deep learning approaches for 
 
 ### 4.1 Baseline CNN
 
-#### Model Architecture 
+#### Motivation
 
-A baseline Convolutional Neural Network (CNN) was developed to establish a performance benchmark for multiclass brain MRI classification. The architecture consists of three convolutional blocks for feature extraction, each followed by a max-pooling layer, before a fully connected layer with dropout regularization and a softmax output layer for four-class classification.
-<p align="center">
-  <img src="images/baseline_cnn_architecture.png" width="700">
-</p>
+A baseline Convolutional Neural Network (CNN) was developed to establish a performance benchmark for multiclass brain MRI classification. This initial model provides a reference for evaluating the impact of transfer learning and subsequent optimization strategies.
 
-*Architecture of the baseline CNN model.*
+#### Model Architecture
 
-A baseline Convolutional Neural Network (CNN) was developed to establish a performance benchmark for multiclass brain MRI classification. The architecture consists of three convolutional blocks for feature extraction, each followed by a max-pooling layer, before a fully connected layer with dropout regularization and a softmax output layer for four-class classification.
+The architecture consists of three convolutional blocks for feature extraction, each followed by a max-pooling layer for spatial downsampling. The extracted features are then passed through a fully connected layer with dropout regularization before a softmax output layer performs four-class classification.
 
 #### Key Components
 
@@ -194,3 +191,91 @@ The baseline CNN successfully learned basic features from the MRI images and dis
 The model also showed signs of overfitting, limiting its ability to generalize effectively to unseen MRI images.
 
 Overall, the baseline CNN established a useful performance benchmark and motivated the adoption of transfer learning using VGG16.
+
+### 4.2 Transfer Learning (Frozen VGG16)
+
+#### Motivation
+
+Transfer learning was adopted to leverage feature representations learned from the ImageNet dataset, enabling the model to extract meaningful visual patterns without learning low-level image features from scratch.
+
+#### Model Architecture
+
+The pretrained VGG16 convolutional base was used as a fixed feature extractor, with all pretrained weights frozen during training. A custom classification head, comprising a GlobalAveragePooling2D layer, a dense layer, dropout regularization, and a Softmax output layer, was added for multiclass brain MRI classification.
+
+#### Results
+
+The frozen VGG16 model demonstrated limited adaptation to the MRI dataset and showed signs of underfitting, resulting in poor discrimination between the four classes. These findings suggest that the pretrained ImageNet features alone were insufficient for accurate brain tumour classification and that task-specific fine-tuning was required to improve performance.
+
+### 4.3 Fine-Tuning VGG16
+
+#### Motivation
+
+To improve adaptation to the MRI dataset, the top convolutional layers of the pretrained VGG16 model were unfrozen and fine-tuned using a reduced learning rate. This approach allows the model to refine high-level feature representations while preserving the general visual knowledge learned from the ImageNet dataset.
+
+#### Fine-Tuning Strategy
+
+- Unfreeze the top four convolutional layers of the VGG16 model.
+- Fine-tune the network using the Adam optimizer with a learning rate of **1 × 10⁻⁵**.
+- Apply early stopping to reduce the risk of overfitting.
+
+The reduced learning rate enables gradual adaptation of the pretrained weights while preserving previously learned visual representations, allowing the model to better capture MRI-specific features.
+
+#### Results
+
+Fine-tuning substantially improved multiclass brain MRI classification and overall model generalization, demonstrating the benefit of adapting pretrained features to the target dataset. However, glioma remained the most challenging tumour class to classify, reflecting its intrinsic complexity and heterogeneity.
+
+## 5. Experimental Model Optimization
+
+Building on the fine-tuned VGG16 model, additional optimization strategies were explored to further improve multiclass brain MRI classification. These experiments investigated whether targeted modifications to the training process and feature adaptation could address the remaining limitations identified during fine-tuning, particularly the classification of glioma tumours.
+
+### 5.1 Class Weights
+
+#### Motivation
+
+Despite the improvements achieved through fine-tuning, glioma remained the most challenging tumour type to classify. Class weighting was therefore introduced to mitigate class imbalance and encourage the model to better learn features from underrepresented classes.
+
+#### Implementation
+
+Class weights were automatically computed from the training data and incorporated into the training process while preserving the same VGG16 architecture and optimization strategy.
+
+#### Results
+
+Class weighting improved overall class balance and enhanced multiclass brain MRI classification, resulting in more balanced predictions across the tumour categories. However, the gains in glioma classification remained modest, suggesting that factors beyond class imbalance contribute to the difficulty of distinguishing glioma tumours.
+
+### 5.2 Extended Fine-Tuning (Top 8 Layers)
+
+#### Motivation
+
+To further improve feature adaptation, a larger portion of the pretrained VGG16 network was unfrozen and fine-tuned.
+
+#### Implementation
+
+The top eight convolutional layers were unfrozen and fine-tuned using the same reduced learning rate to allow gradual adaptation while preserving previously learned feature representations.
+
+#### Results
+
+Extending fine-tuning to the top eight convolutional layers produced a modest improvement in multiclass brain MRI classification and maintained balanced performance across most tumour categories. However, glioma remained the most challenging class, highlighting its intrinsic complexity and heterogeneity and suggesting that deeper fine-tuning alone is insufficient to fully overcome this challenge.
+
+## 6. Model Comparison
+
+This section compares the performance of each model developed throughout the project. Each experiment built on the findings of the previous approach, demonstrating how transfer learning, fine-tuning, and additional optimization strategies progressively improved multiclass brain MRI classification. The table below summarizes the key findings and the progression of the models.
+
+## 6. Model Comparison
+
+This section compares the performance of each model developed throughout the project. Each experiment built on the findings of the previous approach, demonstrating how transfer learning, fine-tuning, and additional optimization strategies progressively improved multiclass brain MRI classification. The table below summarizes the key findings and the progression of the models.
+
+| Model | Strategy | Accuracy* | ROC-AUC* | Main Observation |
+|-------|----------|:---------:|:--------:|------------------|
+| Baseline CNN | CNN trained from scratch | **0.42** | **0.70** | Limited performance with frequent tumour misclassification. |
+| Frozen VGG16 | Transfer learning | **0.27** | **0.57** | Underfitting; pretrained ImageNet features alone were insufficient. |
+| Fine-Tuned VGG16 (Top 4 Layers) | Transfer learning + fine-tuning | **0.59** | **0.81** | Markedly improved performance and model generalization. |
+| Class Weights | Fine-tuning + class weighting | **0.66** | **0.87** | Improved class balance with modest gains for glioma classification. |
+| Extended Fine-Tuning (Top 8 Layers) | Progressive fine-tuning | **0.68** | **0.87** | Best overall performance; glioma remained the most challenging class. |
+
+*Accuracy and ROC-AUC are reported on the independent test dataset.*
+
+### Overall Comparison
+
+Transfer learning substantially improved feature extraction compared with the baseline CNN, but freezing the pretrained VGG16 layers alone resulted in limited adaptation to the MRI dataset. Fine-tuning the pretrained network produced the most significant improvement in classification performance and model generalization. Additional optimization strategies further enhanced overall performance, although glioma remained the most challenging tumour class to classify across all experiments.
+
+> **Note:** The performance metrics reported in this project were obtained from a single experimental run. Due to the stochastic nature of deep learning, including random weight initialization, data shuffling, and hardware-dependent operations, repeated training may produce slightly different results. However, the overall performance trends and conclusions presented in this project are expected to remain consistent.
