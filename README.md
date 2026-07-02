@@ -148,18 +148,23 @@ Representative MRI images from each class included in the dataset.
 
 *Representative MRI images illustrating the four classes used throughout this project.*
 
-## 3. Project Workflow
+## 3. Experimental Workflow
 
-This project follows a progressive deep learning workflow, beginning with a baseline CNN model and systematically introducing transfer learning, fine-tuning, additional optimization strategies, and Grad-CAM explainability. Each stage builds on the findings of the previous experiment, enabling a structured evaluation of model performance, generalization, and interpretability.
+The project followed a progressive experimental workflow, beginning with a baseline CNN and systematically introducing transfer learning, fine-tuning, additional optimization strategies, and Grad-CAM explainability. Each experiment built on the findings of the previous model, allowing the impact of each modification to be evaluated independently.
 
-```mermaid
-graph TD
-    A[MRI Dataset] --> B[Data Preparation]
-    B --> C[Baseline CNN]
-    C --> D[VGG16 Transfer Learning]
-    D --> E[Fine-Tuning]
-    E --> F[Model Optimization]
-    F --> G[Grad-CAM Explainability]
-    G --> H[Model Evaluation]
-```
-The following sections describe each stage of the workflow in detail, together with the rationale, implementation, and evaluation of each modelling approach.
+## 4. Deep Learning Models
+
+This project systematically investigates different deep learning approaches for multiclass brain MRI classification. It begins with a baseline Convolutional Neural Network (CNN) and progressively introduces more advanced methods to improve feature extraction, model generalization, and overall classification performance.
+
+### 4.1 Baseline CNN
+
+#### Model Architecture 
+
+A baseline Convolutional Neural Network (CNN) was developed to establish a performance benchmark for multiclass brain MRI classification. The architecture consists of three convolutional blocks for feature extraction, each followed by a max-pooling layer, before a fully connected layer with dropout regularization and a softmax output layer for four-class classification.
+
+#### Key Components
+
+- Three convolutional blocks with ReLU activation
+- Max-pooling layers for spatial downsampling
+- Dropout regularization to reduce overfitting
+- Softmax output layer for multiclass prediction
