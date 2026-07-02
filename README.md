@@ -123,44 +123,25 @@ These preprocessing steps ensured that all images were presented in a consistent
 
 Representative MRI images from each class included in the dataset.
 
-## Dataset Samples
-
-<p align="center">
-<table>
-<tr>
-<td align="center">
-
-**Glioma Tumour**
-
-<img src="images/glioma.jpg" width="220"/>
-
-</td>
-
-<td align="center">
-
-**Meningioma Tumour**
-
-<img src="images/meningioma.jpg" width="220"/>
-
-</td>
-</tr>
-
-<tr>
-<td align="center">
-
-**No Tumour**
-
-<img src="images/no_tumor.jpg" width="220"/>
-
-</td>
-
-<td align="center">
-
-**Pituitary Tumour**
-
-<img src="images/pituitary.jpg" width="220"/>
-
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td align="center">
+      <strong>Glioma Tumour</strong><br><br>
+      <img src="images/glioma_tumor.jpg" width="220">
+    </td>
+    <td align="center">
+      <strong>Meningioma Tumour</strong><br><br>
+      <img src="images/meningioma_tumor.jpg" width="220">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>No Tumour</strong><br><br>
+      <img src="images/no_tumor.jpg" width="220">
+    </td>
+    <td align="center">
+      <strong>Pituitary Tumour</strong><br><br>
+      <img src="images/pituitary.jpg" width="220">
+    </td>
+  </tr>
 </table>
-</p>
