@@ -9,7 +9,7 @@ This project investigates how different deep learning strategies influence class
 
 -  Multiclass brain MRI classification
 -  Transfer learning with VGG16
--  Progressive fine-tuning and model optimization
+-  Progressive fine-tuning and model optimization 
 -  Comparative evaluation of deep learning models
 -  Grad-CAM explainability
 -  Clinical AI perspective
