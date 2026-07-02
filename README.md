@@ -118,3 +118,11 @@ To improve model generalization and increase image diversity, the following data
 These transformations expose the model to realistic image variations while preserving the underlying anatomical structures.
 
 These preprocessing steps ensured that all images were presented in a consistent format before model training. 
+
+### 2.7 Sample MRI Images
+
+Representative MRI images from each class included in the dataset.
+
+<p align="center">
+<img src="images/sample_mri_classes.png" width="700">
+</p> 
