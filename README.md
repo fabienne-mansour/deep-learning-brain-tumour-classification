@@ -11,7 +11,7 @@ This project investigates how different deep learning strategies influence class
 -  Transfer learning with VGG16
 -  Progressive fine-tuning and model optimization 
 -  Comparative evaluation of deep learning models
--  Grad-CAM explainability
+-  Grad-CAM explainability 
 -  Clinical AI perspective
 
 ---
