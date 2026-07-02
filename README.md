@@ -161,6 +161,13 @@ This project systematically investigates different deep learning approaches for 
 #### Model Architecture 
 
 A baseline Convolutional Neural Network (CNN) was developed to establish a performance benchmark for multiclass brain MRI classification. The architecture consists of three convolutional blocks for feature extraction, each followed by a max-pooling layer, before a fully connected layer with dropout regularization and a softmax output layer for four-class classification.
+<p align="center">
+  <img src="images/baseline_cnn_architecture.png" width="700">
+</p>
+
+*Architecture of the baseline CNN model.*
+
+A baseline Convolutional Neural Network (CNN) was developed to establish a performance benchmark for multiclass brain MRI classification. The architecture consists of three convolutional blocks for feature extraction, each followed by a max-pooling layer, before a fully connected layer with dropout regularization and a softmax output layer for four-class classification.
 
 #### Key Components
 
@@ -169,7 +176,7 @@ A baseline Convolutional Neural Network (CNN) was developed to establish a perfo
 - Dropout regularization to reduce overfitting
 - Softmax output layer for multiclass prediction
 
-### Training Strategy
+#### Training Strategy
 
 To improve model generalization, several techniques were incorporated during training:
 
@@ -180,7 +187,7 @@ To improve model generalization, several techniques were incorporated during tra
 
 These techniques were introduced to reduce overfitting and improve performance on unseen MRI images.
 
-### Results
+#### Results
 
 The baseline CNN successfully learned basic features from the MRI images and distinguished between the four classes. However, its performance was uneven across the different tumour categories, with a clear tendency to favour the **No Tumour** class while struggling to correctly identify several tumour types. This indicates that the model had limited ability to capture the complex visual patterns required for reliable multiclass classification.
 
