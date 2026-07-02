@@ -119,7 +119,7 @@ These transformations expose the model to realistic image variations while prese
 
 These preprocessing steps ensured that all images were presented in a consistent format before model training. 
 
-### 2.7 Sample MRI Images
+## 2.7 Sample MRI Images
 
 Representative MRI images from each class included in the dataset.
 
@@ -127,21 +127,23 @@ Representative MRI images from each class included in the dataset.
   <tr>
     <td align="center">
       <strong>Glioma Tumour</strong><br><br>
-      <img src="images/glioma_tumor.jpg" width="220">
+      <img src="images/glioma_tumor.jpg" width="220" alt="Glioma Tumour MRI">
     </td>
     <td align="center">
       <strong>Meningioma Tumour</strong><br><br>
-      <img src="images/meningioma_tumor.jpg" width="220">
+      <img src="images/meningioma_tumor.jpg" width="220" alt="Meningioma Tumour MRI">
     </td>
   </tr>
   <tr>
     <td align="center">
       <strong>No Tumour</strong><br><br>
-      <img src="images/no_tumor.jpg" width="220">
+      <img src="images/no_tumor.jpg" width="220" alt="No Tumour MRI">
     </td>
     <td align="center">
       <strong>Pituitary Tumour</strong><br><br>
-      <img src="images/pituitary_tumor.jpg" width="220">
+      <img src="images/pituitary.jpg" width="220" alt="Pituitary Tumour MRI">
     </td>
   </tr>
 </table>
+
+*Representative MRI images illustrating the four classes used throughout this project.*
