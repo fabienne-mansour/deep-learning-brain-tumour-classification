@@ -152,6 +152,7 @@ Representative MRI images from each class included in the dataset.
 
 This project follows a progressive deep learning workflow, beginning with a baseline CNN model and systematically introducing transfer learning, fine-tuning, additional optimization strategies, and Grad-CAM explainability. Each stage builds on the findings of the previous experiment, enabling a structured evaluation of model performance, generalization, and interpretability.
 
+
 ```mermaid
 graph TD
     A[MRI Dataset] --> B[Data Preparation]
@@ -162,4 +163,5 @@ graph TD
     F --> G[Grad-CAM Explainability]
     G --> H[Model Evaluation]
 ```
+
 The following sections describe each stage of the workflow in detail, together with the rationale, implementation, and evaluation of each modelling approach.
