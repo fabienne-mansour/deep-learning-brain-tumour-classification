@@ -141,7 +141,7 @@ Representative MRI images from each class included in the dataset.
     </td>
     <td align="center">
       <strong>Pituitary Tumour</strong><br><br>
-      <img src="images/pituitary.jpg" width="220">
+      <img src="images/pituitary_tumor.jpg" width="220">
     </td>
   </tr>
 </table>
