@@ -260,10 +260,6 @@ Extending fine-tuning to the top eight convolutional layers produced a modest im
 
 This section compares the performance of each model developed throughout the project. Each experiment built on the findings of the previous approach, demonstrating how transfer learning, fine-tuning, and additional optimization strategies progressively improved multiclass brain MRI classification. The table below summarizes the key findings and the progression of the models.
 
-## 6. Model Comparison
-
-This section compares the performance of each model developed throughout the project. Each experiment built on the findings of the previous approach, demonstrating how transfer learning, fine-tuning, and additional optimization strategies progressively improved multiclass brain MRI classification. The table below summarizes the key findings and the progression of the models.
-
 | Model | Strategy | Accuracy* | ROC-AUC* | Main Observation |
 |-------|----------|:---------:|:--------:|------------------|
 | Baseline CNN | CNN trained from scratch | **0.42** | **0.70** | Limited performance with frequent tumour misclassification. |
@@ -276,6 +272,18 @@ This section compares the performance of each model developed throughout the pro
 
 ### Overall Comparison
 
-Transfer learning substantially improved feature extraction compared with the baseline CNN, but freezing the pretrained VGG16 layers alone resulted in limited adaptation to the MRI dataset. Fine-tuning the pretrained network produced the most significant improvement in classification performance and model generalization. Additional optimization strategies further enhanced overall performance, although glioma remained the most challenging tumour class to classify across all experiments.
+Transfer learning substantially improved multiclass brain MRI classification compared with the baseline CNN. Fine-tuning the pretrained VGG16 model produced the most consistent improvements in classification performance and generalization, while additional optimization strategies further enhanced feature adaptation and class balance. However, glioma remained the most challenging tumour class to classify accurately across all approaches, highlighting the complexity and heterogeneity of this tumour type.
 
-> **Note:** The performance metrics reported in this project were obtained from a single experimental run. Due to the stochastic nature of deep learning, including random weight initialization, data shuffling, and hardware-dependent operations, repeated training may produce slightly different results. However, the overall performance trends and conclusions presented in this project are expected to remain consistent.
+> **Note:** The performance metrics reported in this project are based on a single training run. Because deep learning models use random processes, such as weight initialization and data shuffling, repeated training may produce slightly different results. However, the overall performance trends and conclusions are expected to remain consistent.
+
+## 7. Grad-CAM Explainability
+
+### 7.1 Why Explainability Matters
+
+Deep learning models are often criticized for functioning as "black boxes," making it difficult to understand how predictions are generated. In medical imaging, model interpretability is particularly important for increasing transparency and supporting clinician confidence in AI-assisted diagnosis.
+
+### 7.2 Grad-CAM Implementation
+
+To improve model interpretability, Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final fine-tuned VGG16 model. This technique highlights the image regions that contribute most strongly to the model's prediction, providing a visual explanation of its decision-making process.
+
+The representative examples below illustrate how the model focuses on clinically relevant MRI regions when classifying different brain tumour types.
