@@ -168,3 +168,22 @@ A baseline Convolutional Neural Network (CNN) was developed to establish a perfo
 - Max-pooling layers for spatial downsampling
 - Dropout regularization to reduce overfitting
 - Softmax output layer for multiclass prediction
+
+### Training Strategy
+
+To improve model generalization, several techniques were incorporated during training:
+
+- Data augmentation
+- Dropout regularization
+- L2 regularization
+- Early stopping
+
+These techniques were introduced to reduce overfitting and improve performance on unseen MRI images.
+
+### Results
+
+The baseline CNN successfully learned basic features from the MRI images and distinguished between the four classes. However, its performance was uneven across the different tumour categories, with a clear tendency to favour the **No Tumour** class while struggling to correctly identify several tumour types. This indicates that the model had limited ability to capture the complex visual patterns required for reliable multiclass classification.
+
+The model also showed signs of overfitting, limiting its ability to generalize effectively to unseen MRI images.
+
+Overall, the baseline CNN established a useful performance benchmark and motivated the adoption of transfer learning using VGG16.
