@@ -286,10 +286,8 @@ Deep learning models are often criticized for functioning as "black boxes," maki
 
 Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final fine-tuned VGG16 model to visualize the MRI regions that contributed most strongly to each prediction. This provides a visual explanation of the model's decision-making process and improves model interpretability.
 
-**Representative Grad-CAM Visualizations**
-
 <p align="center">
-Representative Grad-CAM overlays highlighting the MRI regions that contributed most strongly to the model's predictions.
+**Representative Grad-CAM overlays highlighting the MRI regions that contributed most strongly to the model's predictions.**
 </p>
 
 <table align="center">
