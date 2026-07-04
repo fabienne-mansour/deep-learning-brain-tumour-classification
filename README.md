@@ -18,19 +18,19 @@ This project investigates how different deep learning strategies influence class
 
 ## Table of Contents
 
-1. Project Overview
-2. Dataset
-3. Project Workflow
-4. Deep Learning Models 
-5. Experimental Model Optimization
-6. Model Comparison
-7. Grad-CAM Explainability
-8. Key Findings
-9. Limitations
-10. Future Improvements
-11. Technologies Used
-12. References
-13. Clinical Perspective
+- [1. Project Overview](#1-project-overview)
+- [2. Dataset](#2-dataset)
+- [3. Experimental Workflow](#3-experimental-workflow)
+- [4. Deep Learning Models](#4-deep-learning-models)
+- [5. Experimental Model Optimization](#5-experimental-model-optimization)
+- [6. Model Comparison](#6-model-comparison)
+- [7. Grad-CAM Explainability](#7-grad-cam-explainability)
+- [8. Key Findings](#8-key-findings)
+- [9. Limitations](#9-limitations)
+- [10. Future Improvements](#10-future-improvements)
+- [11. Technologies Used](#11-technologies-used)
+- [12. References](#12-references)
+- [13. Clinical Perspective](#13-clinical-perspective)
 
 ---
 
@@ -46,6 +46,13 @@ This project develops and evaluates a deep learning workflow for multiclass brai
 
 ### 1.3 Main Approaches Explored 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{
+'primaryColor':'#ffffff',
+'primaryTextColor':'#000000',
+'primaryBorderColor':'#000000',
+'lineColor':'#000000'
+}}}%%
+
 graph TD
     A[Baseline CNN] --> B["Transfer Learning - VGG16"]
     B --> C[Fine-Tuning]
@@ -286,8 +293,13 @@ Deep learning models are often criticized for functioning as "black boxes," maki
 
 Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final fine-tuned VGG16 model to visualize the MRI regions that contributed most strongly to each prediction. This provides a visual explanation of the model's decision-making process and improves model interpretability.
 
+
+---
+
+**Representative Grad-CAM Examples**
+
 <p align="center">
-Representative Grad-CAM overlays highlighting the MRI regions that contributed most strongly to the model's predictions.
+    
 </p>
 
 <table align="center">
@@ -308,6 +320,7 @@ Representative Grad-CAM overlays highlighting the MRI regions that contributed m
 </td>
 </tr>
 </table>
+...
 
 ### 7.3 Interpretation
 
@@ -392,9 +405,7 @@ The project was developed using the following programming languages, libraries, 
 
 ## 13. Clinical Perspective
 
-### Disclaimer
-
-This project was developed for educational and research purposes only. It demonstrates the application of deep learning and explainable AI to brain MRI classification and is not intended for clinical diagnosis, treatment planning, or direct medical decision-making.
+> *This project was developed for educational and research purposes only. It demonstrates the application of deep learning and explainable AI to brain MRI classification and is not intended for clinical diagnosis, treatment planning, or direct medical decision-making.*
 
 Artificial intelligence is rapidly transforming medical imaging, with current research moving beyond single-task models towards foundation models and large longitudinal datasets that better reflect real-world clinical practice.
 
