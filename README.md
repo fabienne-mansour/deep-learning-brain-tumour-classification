@@ -287,7 +287,7 @@ Deep learning models are often criticized for functioning as "black boxes," maki
 Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final fine-tuned VGG16 model to visualize the MRI regions that contributed most strongly to each prediction. This provides a visual explanation of the model's decision-making process and improves model interpretability.
 
 <p align="center">
-**Representative Grad-CAM overlays highlighting the MRI regions that contributed most strongly to the model's predictions.**
+Representative Grad-CAM overlays highlighting the MRI regions that contributed most strongly to the model's predictions.
 </p>
 
 <table align="center">
@@ -316,3 +316,100 @@ The Grad-CAM visualizations demonstrate that the model generally focuses on clin
 ### 7.4 Clinical Relevance
 
 Although Grad-CAM does not explain every aspect of the model's reasoning, it provides valuable insight into the model's decision-making process and improves transparency. Explainability techniques such as Grad-CAM are increasingly being explored in medical imaging research to support the development of trustworthy clinical decision-support systems. 
+
+## 8. Key Findings
+
+- A baseline Convolutional Neural Network (CNN) successfully learned basic MRI image features but showed limited performance for multiclass brain MRI classification.
+- Using VGG16 as a fixed feature extractor resulted in underfitting, demonstrating that pretrained ImageNet features alone were insufficient for accurate brain tumour classification.
+- Fine-tuning the pretrained VGG16 model substantially improved classification performance and model generalization.
+- Additional optimization strategies, including class weighting and extended fine-tuning, produced incremental improvements but did not fully overcome the challenge of glioma classification.
+- Grad-CAM visualizations demonstrated that the model focused primarily on clinically relevant MRI regions, improving the transparency and interpretability of the prediction process.
+
+Overall, this project demonstrates that combining transfer learning, progressive fine-tuning, and explainable AI provides a robust framework for multiclass brain MRI classification while highlighting the importance of interpretability in medical imaging applications.
+
+## 9. Limitations
+
+Despite the improvements achieved through transfer learning and fine-tuning, this project has several limitations:
+
+- The models were trained and evaluated using a single public brain MRI dataset, which may limit their ability to generalize to images acquired from different hospitals, MRI scanners, or patient populations.
+- Glioma remained the most challenging tumour type to classify, reflecting the intrinsic complexity and heterogeneity of glioma tumours.
+- The study used a single MRI sequence and did not incorporate multiple MRI sequences (e.g., T1, T2, and FLAIR), which could provide complementary information for brain tumour classification.
+- Model performance was evaluated using an internal test set. External validation on independent clinical datasets was beyond the scope of this project.
+
+These limitations highlight the importance of larger and more diverse datasets, the integration of multiple MRI sequences, and external validation when developing AI models for real-world clinical applications.
+
+## 10. Future Improvements
+
+Several opportunities could further improve the performance and clinical applicability of this project:
+
+- Evaluate the models on larger and more diverse multicentre MRI datasets to improve generalization across different clinical settings.
+- Investigate more recent deep learning architectures, such as EfficientNet, DenseNet, and Vision Transformers (ViTs), to enhance feature extraction and classification performance.
+- Explore the use of multiple MRI sequences (e.g., T1, T2, and FLAIR) to provide complementary information for brain tumour classification.
+- Incorporate additional clinical information, such as patient demographics and medical history, to support more comprehensive diagnostic models.
+- Compare Grad-CAM with other explainable AI techniques to further improve model transparency and clinician confidence.
+- Validate the models on independent external clinical datasets to assess their suitability for real-world clinical decision-support systems.
+
+As deep learning and explainable AI continue to advance, this project demonstrates how transfer learning, progressive fine-tuning, and model interpretability can contribute to the development of trustworthy AI systems for brain tumour classification and future clinical decision support.
+
+## 11. Technologies Used
+
+The project was developed using the following programming languages, libraries, and development tools.
+
+| Category | Technologies |
+|:---------|:-------------|
+| **Programming Language** | Python |
+| **Deep Learning** | TensorFlow, Keras |
+| **Data Processing** | NumPy, Pandas |
+| **Image Processing** | OpenCV, Pillow (PIL) |
+| **Data Visualization** | Matplotlib, Seaborn |
+| **Machine Learning Utilities** | Scikit-learn |
+| **Development Environment** | Google Colab |
+
+## 12. References
+
+### Dataset
+
+- **Brain Tumor Classification (MRI) Dataset** – Kaggle  
+  https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri
+
+### Deep Learning Architecture
+
+- **Very Deep Convolutional Networks for Large-Scale Image Recognition (VGG16)**  
+  Simonyan, K., & Zisserman, A. (2015).  
+  https://arxiv.org/abs/1409.1556
+
+### Explainable AI
+
+- **Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization**  
+  Selvaraju, R. R., et al. (2017).  
+  https://arxiv.org/abs/1610.02391
+
+### Software Documentation
+
+- TensorFlow Documentation — https://www.tensorflow.org/
+- Keras Documentation — https://keras.io/
+- Scikit-learn Documentation — https://scikit-learn.org/
+
+## 13. Clinical Perspective
+
+### Disclaimer
+
+This project was developed for educational and research purposes only. It demonstrates the application of deep learning and explainable AI to brain MRI classification and is not intended for clinical diagnosis, treatment planning, or direct medical decision-making.
+
+Artificial intelligence is rapidly transforming medical imaging, with current research moving beyond single-task models towards foundation models and large longitudinal datasets that better reflect real-world clinical practice.
+
+One example is the **Brain Imaging Adaptive Core (Brain-IAC)** initiative, which investigates foundation models trained on large collections of brain MRI scans that can be adapted to multiple neuroimaging tasks rather than a single classification problem.
+
+**Brain-IAC Research**  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11643205/
+
+Another important development is the **Yale Brain Metastases Longitudinal Dataset**, which combines longitudinal brain MRI studies with clinical and imaging metadata. Resources such as these support the development and validation of more robust AI models capable of monitoring disease progression and treatment response over time.
+
+**Yale Brain Metastases Longitudinal Dataset**  
+https://www.cancerimagingarchive.net/collection/yale-brain-mets-longitudinal/
+
+Although this project focuses on multiclass brain tumour classification using a single public MRI dataset, it reflects the broader direction of clinical AI research, where larger datasets, foundation models, explainable AI, and rigorous clinical validation are becoming increasingly important for developing trustworthy clinical decision-support systems.
+
+This project represents one step towards understanding how deep learning and explainable AI can support future clinical decision-making while recognising that successful clinical implementation requires robust validation, transparency, and close collaboration between AI researchers and healthcare professionals.
+
+Thank you for reading! If you have any questions, suggestions, or feedback, feel free to get in touch or open an issue in this repository.
