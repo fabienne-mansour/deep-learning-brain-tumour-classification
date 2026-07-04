@@ -289,24 +289,32 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final f
 **Representative Grad-CAM Visualizations**
 
 <p align="center">
-Representative Grad-CAM overlays for three MRI classes.
+Representative Grad-CAM overlays highlighting the MRI regions that contributed most strongly to the model's predictions.
 </p>
 
 <table align="center">
 <tr>
 <td align="center">
-<strong>Glioma</strong><br><br>
-<img src="images/glioma_tumor_gradcam_overlay.png" width="240">
+<strong>Glioma Tumour</strong><br><br>
+<img src="images/glioma_tumor_gradcam_overlay.png" width="240" alt="Grad-CAM Glioma Tumour">
 </td>
 
 <td align="center">
-<strong>Meningioma</strong><br><br>
-<img src="images/meningioma_tumor_gradcam_overlay.png" width="240">
+<strong>Meningioma Tumour</strong><br><br>
+<img src="images/meningioma_tumor_gradcam_overlay.png" width="240" alt="Grad-CAM Meningioma Tumour">
 </td>
 
 <td align="center">
-<strong>Pituitary</strong><br><br>
-<img src="images/pituitary_tumor_gradcam_overlay.png" width="240">
+<strong>Pituitary Tumour</strong><br><br>
+<img src="images/pituitary_tumor_gradcam_overlay.png" width="240" alt="Grad-CAM Pituitary Tumour">
 </td>
 </tr>
-</table>   
+</table>
+
+### 7.3 Interpretation
+
+The Grad-CAM visualizations demonstrate that the model generally focuses on clinically relevant regions when classifying brain MRI images. The attention maps for the meningioma and pituitary tumour examples align closely with the corresponding tumour regions, while the glioma example shows less focused attention. These observations are consistent with the quantitative evaluation, where glioma remained the most challenging tumour class to classify.
+
+### 7.4 Clinical Relevance
+
+Although Grad-CAM does not explain every aspect of the model's reasoning, it provides valuable insight into the model's decision-making process and improves transparency. Explainability techniques such as Grad-CAM are increasingly being explored in medical imaging research to support the development of trustworthy clinical decision-support systems. 
