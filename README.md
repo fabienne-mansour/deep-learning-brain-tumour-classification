@@ -68,7 +68,7 @@ This progressive workflow forms the foundation of the experimental evaluation pr
 
 The dataset used in this project is the **Brain Tumour MRI Dataset**, publicly available on Kaggle.
 
-**Dataset:** https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri
+**Dataset:** [Brain Tumour MRI Dataset (Kaggle)](https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri) 
 
 It contains labelled MRI images representing common brain tumour types together with healthy brain MRI scans, making it suitable for multiclass image classification tasks.
 
@@ -93,7 +93,7 @@ No manual dataset organization is required.
 | **No Tumour** | Healthy brain MRI |
 | **Pituitary Tumour** | Tumour of the pituitary gland |
 
-These categories represent distinct clinical conditions that require accurate differentiation for appropriate diagnosis and treatment planning..
+These categories represent distinct clinical conditions that require accurate differentiation for appropriate diagnosis and treatment planning.
 
 ### 2.4 Dataset Distribution 
 
@@ -320,7 +320,7 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final f
 </td>
 </tr>
 </table>
----
+<br>
 
 ### 7.3 Interpretation
 
@@ -362,7 +362,7 @@ Several opportunities could further improve the performance and clinical applica
 - Compare Grad-CAM with other explainable AI techniques to further improve model transparency and clinician confidence.
 - Validate the models on independent external clinical datasets to assess their suitability for real-world clinical decision-support systems.
 
-As deep learning and explainable AI continue to advance, this project demonstrates how transfer learning, progressive fine-tuning, and model interpretability can contribute to the development of trustworthy AI systems for brain tumour classification and future clinical decision support.
+As deep learning and explainable AI continue to advance, this project demonstrates how transfer learning, progressive fine-tuning, and model interpretability can contribute to the development of trustworthy AI systems for brain tumour classification and future clinical decision-support systems.
 
 ## 11. Technologies Used
 
@@ -423,5 +423,3 @@ https://www.cancerimagingarchive.net/collection/yale-brain-mets-longitudinal/
 Although this project focuses on multiclass brain tumour classification using a single public MRI dataset, it reflects the broader direction of clinical AI research, where larger datasets, foundation models, explainable AI, and rigorous clinical validation are becoming increasingly important for developing trustworthy clinical decision-support systems.
 
 This project represents one step towards understanding how deep learning and explainable AI can support future clinical decision-making while recognising that successful clinical implementation requires robust validation, transparency, and close collaboration between AI researchers and healthcare professionals.
-
-Thank you for reading! If you have any questions, suggestions, or feedback, feel free to get in touch or open an issue in this repository.
