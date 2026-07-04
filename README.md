@@ -321,7 +321,6 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final f
 </tr>
 </table>
 <br>
-
 ### 7.3 Interpretation
 
 The Grad-CAM visualizations demonstrate that the model generally focuses on clinically relevant regions when classifying brain MRI images. The attention maps for the meningioma and pituitary tumour examples align closely with the corresponding tumour regions, while the glioma example shows less focused attention. These observations are consistent with the quantitative evaluation, where glioma remained the most challenging tumour class to classify.
