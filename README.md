@@ -309,4 +309,4 @@ Representative Grad-CAM overlays for three MRI classes.
 <img src="images/pituitary_tumor_gradcam_overlay.png" width="240">
 </td>
 </tr>
-</table>  
+</table>   
