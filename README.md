@@ -284,14 +284,12 @@ Deep learning models are often criticized for functioning as "black boxes," maki
 
 ### 7.2 Grad-CAM Implementation
 
-To improve model interpretability, Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final fine-tuned VGG16 model. This technique highlights the image regions that contribute most strongly to the model's prediction, providing a visual explanation of its decision-making process.
+Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final fine-tuned VGG16 model to visualize the MRI regions that contributed most strongly to each prediction. This provides a visual explanation of the model's decision-making process and improves model interpretability.
 
-The representative examples below illustrate how the model focuses on clinically relevant MRI regions when classifying different brain tumour types.
-
-<h3>7.3 Representative Grad-CAM Visualizations</h3>
+**Representative Grad-CAM Visualizations**
 
 <p align="center">
-Representative Grad-CAM overlays illustrating the regions that contributed most strongly to the model's predictions.
+Representative Grad-CAM overlays for three MRI classes.
 </p>
 
 <table align="center">
@@ -311,4 +309,4 @@ Representative Grad-CAM overlays illustrating the regions that contributed most 
 <img src="images/pituitary_tumor_gradcam_overlay.png" width="240">
 </td>
 </tr>
-</table> 
+</table>  
