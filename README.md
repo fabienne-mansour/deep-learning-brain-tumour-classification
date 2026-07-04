@@ -320,7 +320,7 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final f
 </td>
 </tr>
 </table>
-...
+---
 
 ### 7.3 Interpretation
 
@@ -406,6 +406,7 @@ The project was developed using the following programming languages, libraries, 
 ## 13. Clinical Perspective
 
 > *This project was developed for educational and research purposes only. It demonstrates the application of deep learning and explainable AI to brain MRI classification and is not intended for clinical diagnosis, treatment planning, or direct medical decision-making.*
+
 
 Artificial intelligence is rapidly transforming medical imaging, with current research moving beyond single-task models towards foundation models and large longitudinal datasets that better reflect real-world clinical practice.
 
