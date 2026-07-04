@@ -3,7 +3,7 @@ A deep learning workflow for multiclass brain MRI classification using Convoluti
 
 This project investigates how different deep learning strategies influence classification performance, model generalization, and interpretability in brain MRI classification.
 
-**Tools:** Python, TensorFlow, Keras, NumPy, Pandas, Matplotlib, scikit-learn, OpenCV, Pillow (PIL), Google Colab.
+**Tools:** Python, TensorFlow, Keras, NumPy, Pandas, Matplotlib, scikit-learn, OpenCV, Pillow (PIL), Google Colab. 
 
 ##  Project Highlights
 
