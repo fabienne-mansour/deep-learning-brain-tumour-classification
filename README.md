@@ -269,8 +269,8 @@ This section compares the performance of each model developed throughout the pro
 
 | Model | Strategy | Accuracy* | ROC-AUC* | Main Observation |
 |-------|----------|:---------:|:--------:|------------------|
-| Baseline CNN | CNN trained from scratch | **0.40** | **0.69** | Limited performance with frequent tumour misclassification. |
-| Frozen VGG16 | Transfer learning | **0.31** | **0.63** | Underfitting; pretrained ImageNet features alone were insufficient. |
+| Baseline CNN | CNN trained from scratch | **0.40** | **0.73** | Limited performance with frequent tumour misclassification. |
+| Frozen VGG16 | Transfer learning | **0.26** | **0.65** | Underfitting; pretrained ImageNet features alone were insufficient. |
 | Fine-Tuned VGG16 (Top 4 Layers) | Transfer learning + fine-tuning | **0.64** | **0.85** | Markedly improved performance and model generalization. |
 | Class Weights | Fine-tuning + class weighting | **0.63** | **0.86** | Improved class balance with modest gains for glioma classification. |
 | Extended Fine-Tuning (Top 8 Layers) | Progressive fine-tuning | **0.65** | **0.87** | Best overall performance; glioma remained the most challenging class. |
