@@ -151,7 +151,7 @@ Representative MRI images from each class included in the dataset.
       <img src="images/pituitary_tumor.jpg" width="220" alt="Pituitary Tumour MRI">
     </td>
   </tr>
-</table>
+</table> 
 
 *Representative MRI images illustrating the four classes used throughout this project.*
 
@@ -299,25 +299,21 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final f
 **Representative Grad-CAM Examples**
 
 <table align="center">
-<tr>
-<td align="center">
-<strong>Glioma Tumour</strong><br><br>
-<img src="images/glioma_tumor_gradcam_overlay.png" width="240" alt="Grad-CAM Glioma Tumour">
-</td>
-
-<td align="center">
-<strong>Meningioma Tumour</strong><br><br>
-<img src="images/meningioma_tumor_gradcam_overlay.png" width="240" alt="Grad-CAM Meningioma Tumour">
-</td>
-
-<td align="center">
-<strong>Pituitary Tumour</strong><br><br>
-<img src="images/pituitary_tumor_gradcam_overlay.png" width="240" alt="Grad-CAM Pituitary Tumour">
-</td>
-</tr>
+  <tr>
+    <td align="center">
+      <strong>Glioma Tumour</strong><br><br>
+      <img src="images/glioma_tumor_gradcam_overlay.png" width="220" alt="Glioma Tumour Grad-CAM">
+    </td>
+    <td align="center">
+      <strong>Meningioma Tumour</strong><br><br>
+      <img src="images/meningioma_tumor_gradcam_overlay.png" width="220" alt="Meningioma Tumour Grad-CAM">
+    </td>
+    <td align="center">
+      <strong>Pituitary Tumour</strong><br><br>
+      <img src="images/pituitary_tumor_gradcam_overlay.png" width="220" alt="Pituitary Tumour Grad-CAM">
+    </td>
+  </tr>
 </table>
-
-<br> 
 
 ### 7.3 Interpretation
 
