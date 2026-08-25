@@ -266,15 +266,15 @@ These results highlight a trade-off between overall classification performance a
 
 ## 6. Model Comparison
 
-This section compares the performance of each model developed throughout the project. Each experiment built on the findings of the previous approach, demonstrating how transfer learning, fine-tuning, and additional optimization strategies progressively improved multiclass brain MRI classification. The table below summarizes the key findings and the progression of the models.
+This section compares the performance of each model developed throughout the project. The results demonstrate the progression from the baseline CNN to transfer learning and fine-tuning, followed by two independent optimization strategies evaluated from the same 4-layer fine-tuned checkpoint. The table below summarizes the key findings across all models. 
 
-| Model | Strategy | Accuracy* | ROC-AUC* | Main Observation |
-|-------|----------|:---------:|:--------:|------------------|
-| Baseline CNN | CNN trained from scratch | **0.40** | **0.73** | Limited performance with frequent tumour misclassification. |
-| Frozen VGG16 | Transfer learning | **0.26** | **0.65** | Underfitting; pretrained ImageNet features alone were insufficient. |
-| Fine-Tuned VGG16 (Top 4 Layers) | Transfer learning + fine-tuning | **0.64** | **0.85** | Markedly improved performance and model generalization. |
-| Class Weights | Fine-tuning + class weighting | **0.63** | **0.86** | Improved class balance with modest gains for glioma classification. |
-| Extended Fine-Tuning (Top 8 Layers) | Progressive fine-tuning | **0.65** | **0.87** | Best overall performance; glioma remained the most challenging class. |
+| Model                                 | Strategy                        | Accuracy* |  ROC-AUC* | Main Observation                                                       |
+| ------------------------------------- | ------------------------------- | :-------: | :-------: | ---------------------------------------------------------------------- |
+| Baseline CNN                          | CNN trained from scratch        |  **0.38** | **0.642** | Limited performance with frequent tumour misclassification.            |
+| Frozen VGG16                          | Transfer learning               |  **0.59** | **0.835** | Substantial improvement over the baseline using pretrained features.   |
+| Fine-Tuned VGG16 (Final 4 Layers)     | Transfer learning + fine-tuning |  **0.71** | **0.894** | Strong improvement in overall classification performance.              |
+| Class Weights                         | Fine-tuning + class weighting   |  **0.73** | **0.904** | Highest glioma recall (**0.37**) among the evaluated models.           |
+| Extended Fine-Tuning (Final 8 Layers) | Extended fine-tuning            |  **0.74** | **0.920** | Best overall accuracy and ROC-AUC; glioma recall remained challenging. |
 
 *Accuracy and ROC-AUC are reported on the independent test dataset.*
 
