@@ -367,15 +367,17 @@ As deep learning and explainable AI continue to advance, the findings of this pr
 
 The project was developed using the following programming languages, libraries, and development tools.
 
-| Category | Technologies |
-|:---------|:-------------|
-| **Programming Language** | Python |
-| **Deep Learning** | TensorFlow, Keras |
-| **Data Processing** | NumPy, Pandas |
-| **Image Processing** | OpenCV, Pillow (PIL) |
-| **Data Visualization** | Matplotlib, Seaborn |
-| **Machine Learning Utilities** | Scikit-learn |
-| **Development Environment** | Google Colab |
+| Category                       | Technologies                |
+| :----------------------------- | :-------------------------- |
+| **Programming Language**       | Python                      |
+| **Deep Learning**              | TensorFlow, Keras           |
+| **Model Architecture**         | VGG16 (ImageNet pretrained) |
+| **Data Processing**            | NumPy, Pandas               |
+| **Image Processing**           | OpenCV, Pillow (PIL)        |
+| **Data Visualization**         | Matplotlib, Seaborn         |
+| **Machine Learning Utilities** | Scikit-learn                |
+| **Development Environment**    | Google Colab                |
+
 
 ## 12. References
 
@@ -386,21 +388,23 @@ The project was developed using the following programming languages, libraries, 
 
 ### Deep Learning Architecture
 
-- **Very Deep Convolutional Networks for Large-Scale Image Recognition (VGG16)**  
-  Simonyan, K., & Zisserman, A. (2015).  
+- **Simonyan, K., & Zisserman, A. (2015).**  
+  *Very Deep Convolutional Networks for Large-Scale Image Recognition.*  
+  arXiv:1409.1556  
   https://arxiv.org/abs/1409.1556
 
 ### Explainable AI
 
-- **Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization**  
-  Selvaraju, R. R., et al. (2017).  
+- **Selvaraju, R. R., et al. (2017).**  
+  *Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization.*  
+  Proceedings of the IEEE International Conference on Computer Vision (ICCV), 618–626.  
   https://arxiv.org/abs/1610.02391
 
 ### Software Documentation
 
 - TensorFlow Documentation — https://www.tensorflow.org/
 - Keras Documentation — https://keras.io/
-- Scikit-learn Documentation — https://scikit-learn.org/
+- Scikit-learn Documentation — https://scikit-learn.org/ 
 
 ## 13. Clinical Perspective
 
