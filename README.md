@@ -342,11 +342,12 @@ Overall, this project demonstrates how transfer learning, progressive fine-tunin
 Despite the improvements achieved through transfer learning and fine-tuning, this project has several limitations:
 
 - The models were trained and evaluated using a single public brain MRI dataset, which may limit their ability to generalize to images acquired from different hospitals, MRI scanners, or patient populations.
-- Glioma remained the most challenging tumour type to classify, reflecting the intrinsic complexity and heterogeneity of glioma tumours.
-- The study used a single MRI sequence and did not incorporate multiple MRI sequences (e.g., T1, T2, and FLAIR), which could provide complementary information for brain tumour classification.
+- Glioma remained the most challenging tumour type to classify across the evaluated models, indicating that the current approach was less effective at distinguishing this class.
+- The dataset does not provide the multimodal MRI information typically available in more comprehensive neuroimaging studies (e.g., T1, T2, and FLAIR), limiting the amount of complementary imaging information available to the model.
 - Model performance was evaluated using an internal test set. External validation on independent clinical datasets was beyond the scope of this project.
+- The model performs image-level classification and does not incorporate tumour segmentation, longitudinal imaging, or clinical patient information that could provide additional context for interpretation.
 
-These limitations highlight the importance of larger and more diverse datasets, the integration of multiple MRI sequences, and external validation when developing AI models for real-world clinical applications.
+These limitations highlight the importance of larger and more diverse datasets, richer imaging and clinical information, and external validation when developing AI models intended for real-world clinical applications. 
 
 ## 10. Future Improvements
 
