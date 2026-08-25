@@ -302,15 +302,18 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final e
 <table align="center">
   <tr>
     <td align="center">
-      <strong>Glioma Tumour</strong><br><br>
+      <strong>Glioma Tumour</strong><br>
+      <em>Misclassified</em><br><br>
       <img src="images/glioma_tumor_gradcam_overlay.png" width="220" alt="Glioma Tumour Grad-CAM">
     </td>
     <td align="center">
-      <strong>Meningioma Tumour</strong><br><br>
+      <strong>Meningioma Tumour</strong><br>
+      <em>Correctly Classified</em><br><br>
       <img src="images/meningioma_tumor_gradcam_overlay.png" width="220" alt="Meningioma Tumour Grad-CAM">
     </td>
     <td align="center">
-      <strong>Pituitary Tumour</strong><br><br>
+      <strong>Pituitary Tumour</strong><br>
+      <em>Misclassified</em><br><br>
       <img src="images/pituitary_tumor_gradcam_overlay.png" width="220" alt="Pituitary Tumour Grad-CAM">
     </td>
   </tr>
@@ -318,11 +321,11 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final e
 
 ### 7.3 Interpretation
 
-The Grad-CAM visualizations demonstrate that the model generally focuses on clinically relevant regions when classifying brain MRI images. The attention maps for the meningioma and pituitary tumour examples align reasonably well with the tumour location, whereas the glioma example shows more diffuse attention. These observations are consistent with the quantitative evaluation, where glioma remained the most challenging tumour class to classify.
+Grad-CAM shows different attention patterns across the selected MRI examples. The correctly classified meningioma image shows strong activation around the visible tumour region, while the misclassified glioma and pituitary examples show attention away from the main abnormal regions. These examples highlight both the interpretability of Grad-CAM and the remaining limitations of the model.
 
 ### 7.4 Clinical Relevance
 
-Although Grad-CAM does not explain every aspect of the model's reasoning, it provides valuable insight into the model's decision-making process and improves transparency. Explainability techniques such as Grad-CAM are increasingly being explored in medical imaging research to support the development of trustworthy clinical decision-support systems. 
+Although Grad-CAM does not provide a complete explanation of model reasoning, it offers useful insight into the image regions influencing individual predictions and improves model transparency. Explainability techniques such as Grad-CAM are increasingly being explored in medical imaging research to support the development of trustworthy clinical decision-support systems. 
 
 ## 8. Key Findings
 
