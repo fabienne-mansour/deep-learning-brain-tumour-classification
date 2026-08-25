@@ -280,9 +280,9 @@ This section compares the performance of each model developed throughout the pro
 
 ### Overall Comparison
 
-Transfer learning substantially improved multiclass brain MRI classification compared with the baseline CNN. Fine-tuning the pretrained VGG16 model produced the most consistent improvements in classification performance and generalization, while additional optimization strategies further enhanced feature adaptation and class balance. However, glioma remained the most challenging tumour class to classify accurately across all approaches, highlighting the complexity and heterogeneity of this tumour type.
+Transfer learning substantially improved multiclass brain MRI classification compared with the baseline CNN. Fine-tuning the pretrained VGG16 model produced further improvements, with extended fine-tuning of the final eight layers achieving the strongest overall performance. Class weighting produced the highest glioma recall, highlighting a trade-off between overall classification performance and sensitivity to the most challenging tumour class. Despite these improvements, glioma remained the most difficult class to identify correctly. 
 
-> **Note:** The performance metrics reported in this project are based on a single training run. Because deep learning models use random processes, such as weight initialization and data shuffling, repeated training may produce slightly different results. However, the overall performance trends and conclusions are expected to remain consistent.
+> *Note:* The experiments were run more than once and produced slightly different metric values due to the stochastic nature of deep learning training. However, the overall performance trends remained similar across the observed runs and are expected to remain generally consistent, although repeated training may produce some variation.
 
 ## 7. Grad-CAM Explainability
 
@@ -292,7 +292,7 @@ Deep learning models are often criticized for functioning as "black boxes," maki
 
 ### 7.2 Grad-CAM Implementation
 
-Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final fine-tuned VGG16 model to visualize the MRI regions that contributed most strongly to each prediction. This provides a visual explanation of the model's decision-making process and improves model interpretability.
+Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final extended fine-tuned VGG16 model to visualize the MRI regions that contributed most strongly to its predictions. This provides insight into the image regions influencing the model's decisions and improves model interpretability.
 
 
 ---
