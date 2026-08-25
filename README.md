@@ -232,35 +232,37 @@ This remaining limitation motivated the additional optimization experiments expl
 
 ## 5. Experimental Model Optimization
 
-Building on the fine-tuned VGG16 model, additional optimization strategies were explored to further improve multiclass brain MRI classification. These experiments investigated whether targeted modifications to the training process and feature adaptation could address the remaining limitations identified during fine-tuning, particularly the classification of glioma tumours.
+Building on the 4-layer fine-tuned VGG16 model, two additional optimization strategies were explored: class weighting and extended fine-tuning. Both experiments used the same 4-layer fine-tuned model as a common starting point, allowing their effects on multiclass brain MRI classification to be compared more directly.
 
 ### 5.1 Class Weights
 
 #### Motivation
 
-Despite the improvements achieved through fine-tuning, glioma remained the most challenging tumour type to classify. Class weighting was therefore introduced to mitigate class imbalance and encourage the model to better learn features from underrepresented classes.
+Despite the improvements achieved through fine-tuning, glioma remained the most challenging tumour type to classify. Class weighting was explored to place greater emphasis on less represented classes and investigate whether this could improve glioma detection.
 
 #### Implementation
 
-Class weights were automatically computed from the training data and incorporated into the training process while preserving the same VGG16 architecture and optimization strategy.
+Class weights were automatically computed from the training data and incorporated into the training process. The experiment started from the saved 4-layer fine-tuned model using a fresh optimizer state to provide a controlled comparison with extended fine-tuning.
 
 #### Results
 
-Class weighting improved overall class balance and enhanced multiclass brain MRI classification, resulting in more balanced predictions across the tumour categories. However, the gains in glioma classification remained modest, suggesting that factors beyond class imbalance contribute to the difficulty of distinguishing glioma tumours.
+Class weighting slightly improved overall performance and increased glioma recall from 0.24 to 0.37, producing the highest glioma recall among the evaluated models. However, misclassification of glioma cases remained substantial, indicating that class weighting alone did not fully resolve this challenge.
 
 ### 5.2 Extended Fine-Tuning (Top 8 Layers)
 
 #### Motivation
 
-To further improve feature adaptation, a larger portion of the pretrained VGG16 network was unfrozen and fine-tuned.
+The final eight VGG16 layers were unfrozen to investigate whether deeper feature adaptation could further improve classification performance, particularly for glioma.
 
 #### Implementation
 
-The top eight convolutional layers were unfrozen and fine-tuned using the same reduced learning rate to allow gradual adaptation while preserving previously learned feature representations.
+The saved 4-layer fine-tuned weights were restored before unfreezing the final eight VGG16 layers. The model was then fine-tuned using the same reduced learning rate and a fresh optimizer state, ensuring that this experiment started from the same checkpoint as the class-weight experiment.
 
 #### Results
 
-Extending fine-tuning to the top eight convolutional layers produced a modest improvement in multiclass brain MRI classification and maintained balanced performance across most tumour categories. However, glioma remained the most challenging class, highlighting its intrinsic complexity and heterogeneity and suggesting that deeper fine-tuning alone is insufficient to fully overcome this challenge.
+Extended fine-tuning achieved the strongest overall performance, reaching an accuracy of 0.74 and a ROC-AUC of 0.920. Glioma recall improved from 0.24 to 0.32 compared with the 4-layer model, although it remained lower than the 0.37 achieved with class weighting.
+
+These results highlight a trade-off between overall classification performance and sensitivity to the more challenging glioma class.
 
 ## 6. Model Comparison
 
