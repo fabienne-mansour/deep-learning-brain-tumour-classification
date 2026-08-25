@@ -317,7 +317,7 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final f
 </tr>
 </table>
 
-<br>
+<br> 
 
 ### 7.3 Interpretation
 
