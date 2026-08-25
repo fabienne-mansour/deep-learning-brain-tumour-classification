@@ -411,18 +411,18 @@ The project was developed using the following programming languages, libraries, 
 > *This project was developed for educational and research purposes only. It demonstrates the application of deep learning and explainable AI to brain MRI classification and is not intended for clinical diagnosis, treatment planning, or direct medical decision-making.*
 
 
-Artificial intelligence is rapidly transforming medical imaging, with current research moving beyond single-task models towards foundation models and large longitudinal datasets that better reflect real-world clinical practice.
+Recent research in medical imaging is increasingly exploring approaches that extend beyond single-task models, including foundation models and large longitudinal datasets designed to support more generalizable and clinically relevant AI research.
 
-One example is the **Brain Imaging Adaptive Core (Brain-IAC)** initiative, which investigates foundation models trained on large collections of brain MRI scans that can be adapted to multiple neuroimaging tasks rather than a single classification problem.
+One example is Brain Imaging Adaptive Core (BrainIAC), a foundation model developed to learn generalizable representations from large collections of brain MRI scans and adapt them to multiple downstream neuroimaging tasks rather than a single classification problem.
 
 **Brain-IAC Research**  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11643205/
 
-Another important development is the **Yale Brain Metastases Longitudinal Dataset**, which combines longitudinal brain MRI studies with clinical and imaging metadata. Resources such as these support the development and validation of more robust AI models capable of monitoring disease progression and treatment response over time.
+Another important development is the Yale Brain Metastases Longitudinal Dataset, which contains longitudinal brain MRI studies from patients with clinically confirmed brain metastases together with demographic, scanner, and image acquisition information. Resources such as this demonstrate how larger longitudinal and multimodal imaging datasets can support research into disease progression, treatment response, and more generalizable medical imaging AI.
 
 **Yale Brain Metastases Longitudinal Dataset**  
 https://www.cancerimagingarchive.net/collection/yale-brain-mets-longitudinal/
 
-Although this project focuses on multiclass brain tumour classification using a single public MRI dataset, it reflects the broader direction of clinical AI research, where larger datasets, foundation models, explainable AI, and rigorous clinical validation are becoming increasingly important for developing trustworthy clinical decision-support systems.
+Although this project focuses on multiclass brain tumour classification using a single public MRI dataset, it connects with broader directions in clinical AI research, where larger datasets, foundation models, explainable AI, and rigorous clinical validation are increasingly important for developing trustworthy clinical decision-support systems.
 
-This project represents one step towards understanding how deep learning and explainable AI can support future clinical decision-making while recognising that successful clinical implementation requires robust validation, transparency, and close collaboration between AI researchers and healthcare professionals.
+This project represents one step towards understanding how deep learning and explainable AI can be investigated in brain MRI analysis, while recognising that successful clinical translation requires robust external validation, transparency, diverse clinical data, and close collaboration between AI researchers and healthcare professionals.
