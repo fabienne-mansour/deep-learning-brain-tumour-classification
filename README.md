@@ -214,7 +214,7 @@ The frozen VGG16 model substantially improved classification performance compare
 
 #### Motivation
 
-To improve adaptation to the MRI dataset, the top convolutional layers of the pretrained VGG16 model were unfrozen and fine-tuned using a reduced learning rate. This approach allows the model to refine high-level feature representations while preserving the general visual knowledge learned from the ImageNet dataset.
+To improve adaptation to the MRI dataset, the final layers of the pretrained VGG16 model were unfrozen and fine-tuned using a reduced learning rate. This approach allows the model to refine high-level feature representations while preserving the general visual knowledge learned from the ImageNet dataset.
 
 #### Fine-Tuning Strategy
 
@@ -248,7 +248,7 @@ Class weights were automatically computed from the training data and incorporate
 
 Class weighting slightly improved overall performance and increased glioma recall from 0.24 to 0.37, producing the highest glioma recall among the evaluated models. However, misclassification of glioma cases remained substantial, indicating that class weighting alone did not fully resolve this challenge.
 
-### 5.2 Extended Fine-Tuning (Top 8 Layers)
+### 5.2 Extended Fine-Tuning (Final 8 Layers) 
 
 #### Motivation
 
@@ -415,7 +415,7 @@ Recent research in medical imaging is increasingly exploring approaches that ext
 
 One example is Brain Imaging Adaptive Core (BrainIAC), a foundation model developed to learn generalizable representations from large collections of brain MRI scans and adapt them to multiple downstream neuroimaging tasks rather than a single classification problem.
 
-**Brain-IAC Research**  
+**BrainIAC Research**  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11643205/
 
 Another important development is the Yale Brain Metastases Longitudinal Dataset, which contains longitudinal brain MRI studies from patients with clinically confirmed brain metastases together with demographic, scanner, and image acquisition information. Resources such as this demonstrate how larger longitudinal and multimodal imaging datasets can support research into disease progression, treatment response, and more generalizable medical imaging AI.
