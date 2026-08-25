@@ -93,7 +93,7 @@ No manual dataset organization is required.
 | **No Tumour** | Healthy brain MRI |
 | **Pituitary Tumour** | Tumour of the pituitary gland |
 
-These categories represent distinct clinical conditions that require accurate differentiation for appropriate diagnosis and treatment planning.
+These categories represent distinct clinical conditions, making their differentiation relevant to brain MRI analysis. 
 
 ### 2.4 Dataset Distribution 
 
@@ -113,9 +113,9 @@ The dataset was divided into training, validation, and testing subsets. A valida
 
 ### 2.6 Image Preprocessing and Data Augmentation
 
-Before training, all MRI images were resized to **224 × 224** pixels and normalized by scaling pixel values to the range **[0, 1]**.
+All MRI images were resized to 224 × 224 pixels. For the baseline CNN, pixel values were normalized to the range [0, 1]. For the VGG16 experiments, the images were processed using the VGG16-specific preprocess_input function to ensure compatibility with the ImageNet-pretrained model.
 
-To improve model generalization and increase image diversity, the following data augmentation techniques were applied:
+Data augmentation was applied to the training set to improve model generalization and increase image diversity using the following transformations:
 
 - Rotation
 - Zoom
