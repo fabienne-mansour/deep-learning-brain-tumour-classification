@@ -42,7 +42,7 @@ Brain tumours are among the most complex neurological diseases to diagnose, requ
 
 ### 1.2 Project Objective 
 
-This project develops and evaluates a deep learning workflow for multiclass brain MRI classification, progressing from a baseline Convolutional Neural Network (CNN) to transfer learning with VGG16 and fine-tuning strategies. In addition to improving predictive performance, Grad-CAM explainability is incorporated to visualize the MRI regions that influence model predictions and improve model transparency and interpretability. 
+This project develops and evaluates a deep learning workflow for multiclass brain MRI classification, progressing from a baseline Convolutional Neural Network (CNN) to transfer learning with VGG16 and fine-tuning strategies. In addition to improving predictive performance, Grad-CAM explainability is incorporated to visualize the MRI regions that influence model predictions and improve model transparency and interpretability.  
 
 ### 1.3 Main Approaches Explored 
 ```mermaid
