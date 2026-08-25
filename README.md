@@ -321,7 +321,7 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final e
 
 ### 7.3 Interpretation
 
-Grad-CAM shows different attention patterns across the selected MRI examples. The correctly classified meningioma image shows strong activation around the visible tumour region, while the misclassified glioma and pituitary examples show attention away from the main abnormal regions. These examples highlight both the interpretability of Grad-CAM and the remaining limitations of the model.
+Grad-CAM shows different attention patterns across the selected MRI examples. The correctly classified meningioma image shows strong activation around the visible tumour region, while the misclassified glioma and pituitary examples show attention away from the main abnormal regions. Notably, the pituitary example was misclassified despite the model showing stronger overall performance for this class, illustrating that class-level performance does not guarantee correct predictions for individual MRI images. These examples highlight both the interpretability of Grad-CAM and the remaining limitations of the model. 
 
 ### 7.4 Clinical Relevance
 
@@ -329,13 +329,13 @@ Although Grad-CAM does not provide a complete explanation of model reasoning, it
 
 ## 8. Key Findings
 
-- A baseline Convolutional Neural Network (CNN) successfully learned basic MRI image features but showed limited performance for multiclass brain MRI classification.
-- Using VGG16 as a fixed feature extractor resulted in underfitting, demonstrating that pretrained ImageNet features alone were insufficient for accurate brain tumour classification.
-- Fine-tuning the pretrained VGG16 model substantially improved classification performance and model generalization.
-- Additional optimization strategies, including class weighting and extended fine-tuning, produced incremental improvements but did not fully overcome the challenge of glioma classification.
-- Grad-CAM visualizations demonstrated that the model focused primarily on clinically relevant MRI regions, improving the transparency and interpretability of the prediction process.
+- The baseline CNN established a useful benchmark but showed limited multiclass classification performance and signs of overfitting.
+- Transfer learning with frozen VGG16 substantially improved performance compared with the baseline CNN, demonstrating the benefit of pretrained feature extraction.
+- Fine-tuning the final four VGG16 layers produced further improvements in overall classification performance, although glioma remained the most challenging class.
+- Class weighting achieved the highest glioma recall (0.37), while extended fine-tuning of the final eight VGG16 layers achieved the strongest overall performance with 0.74 accuracy and 0.920 ROC-AUC.
+- Grad-CAM revealed different attention patterns across individual MRI examples, illustrating both successful model attention and failure cases where activation was directed away from the main abnormal regions.
 
-Overall, this project demonstrates that combining transfer learning, progressive fine-tuning, and explainable AI provides a robust framework for multiclass brain MRI classification while highlighting the importance of interpretability in medical imaging applications.
+Overall, this project demonstrates how transfer learning, progressive fine-tuning, targeted optimization, and explainable AI can be combined within a structured workflow for multiclass brain MRI classification, while highlighting the importance of evaluating both predictive performance and model interpretability.
 
 ## 9. Limitations
 
