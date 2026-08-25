@@ -313,7 +313,7 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final f
       <img src="images/pituitary_tumor_gradcam_overlay.png" width="220" alt="Pituitary Tumour Grad-CAM">
     </td>
   </tr>
-</table>
+</table> 
 
 ### 7.3 Interpretation
 
