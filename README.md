@@ -157,7 +157,7 @@ Representative MRI images from each class included in the dataset.
 
 ## 3. Experimental Workflow
 
-The project followed a progressive experimental workflow, beginning with a baseline CNN and systematically introducing transfer learning, fine-tuning, additional optimization strategies, and Grad-CAM explainability. Each experiment built on the findings of the previous model, allowing the impact of each modification to be evaluated independently.
+The project followed a progressive experimental workflow, beginning with a baseline CNN and systematically introducing transfer learning, fine-tuning, additional optimization strategies, and Grad-CAM explainability. Following the initial fine-tuning stage, class weighting and extended fine-tuning were evaluated as separate optimization strategies using the same 4-layer fine-tuned model as a common starting point. This approach allowed the effect of each optimization strategy to be compared more directly. 
 
 ## 4. Deep Learning Models
 
