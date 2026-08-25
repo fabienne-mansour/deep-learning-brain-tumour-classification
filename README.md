@@ -355,12 +355,13 @@ Several opportunities could further improve the performance and clinical applica
 
 - Evaluate the models on larger and more diverse multicentre MRI datasets to improve generalization across different clinical settings.
 - Investigate more recent deep learning architectures, such as EfficientNet, DenseNet, and Vision Transformers (ViTs), to enhance feature extraction and classification performance.
-- Explore the use of multiple MRI sequences (e.g., T1, T2, and FLAIR) to provide complementary information for brain tumour classification.
+- Explore multimodal MRI data incorporating complementary sequences such as T1, T2, and FLAIR to provide richer imaging information for brain tumour classification.
 - Incorporate additional clinical information, such as patient demographics and medical history, to support more comprehensive diagnostic models.
-- Compare Grad-CAM with other explainable AI techniques to further improve model transparency and clinician confidence.
+- Compare Grad-CAM with other explainable AI techniques and systematically evaluate attribution patterns across both correctly classified and misclassified cases to better understand model behaviour and failure modes.
 - Validate the models on independent external clinical datasets to assess their suitability for real-world clinical decision-support systems.
+- Explore class-specific optimization strategies, alternative loss functions, and decision-threshold tuning to investigate whether glioma sensitivity can be improved without substantially reducing overall classification performance.
 
-As deep learning and explainable AI continue to advance, this project demonstrates how transfer learning, progressive fine-tuning, and model interpretability can contribute to the development of trustworthy AI systems for brain tumour classification and future clinical decision-support systems.
+As deep learning and explainable AI continue to advance, the findings of this project highlight several directions for extending MRI classification research, including richer datasets, improved class-specific performance, more advanced architectures, systematic explainability analysis, and external validation.
 
 ## 11. Technologies Used
 
