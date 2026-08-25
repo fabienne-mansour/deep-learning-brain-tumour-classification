@@ -178,6 +178,7 @@ The architecture consists of three convolutional blocks for feature extraction, 
 - Three convolutional blocks with ReLU activation
 - Max-pooling layers for spatial downsampling
 - Dropout regularization to reduce overfitting
+- L2 regularization in the dense layer
 - Softmax output layer for multiclass prediction
 
 #### Training Strategy
@@ -193,11 +194,7 @@ These techniques were introduced to reduce overfitting and improve performance o
 
 #### Results
 
-The baseline CNN successfully learned basic features from the MRI images and distinguished between the four classes. However, its performance was uneven across the different tumour categories, with a clear tendency to favour the **No Tumour** class while struggling to correctly identify several tumour types. This indicates that the model had limited ability to capture the complex visual patterns required for reliable multiclass classification.
-
-The model also showed signs of overfitting, limiting its ability to generalize effectively to unseen MRI images.
-
-Overall, the baseline CNN established a useful performance benchmark and motivated the adoption of transfer learning using VGG16.
+The baseline CNN showed limited multiclass classification performance, with frequent tumour misclassification and a tendency to favour the No Tumour class. The model also showed signs of overfitting, indicating limited generalization to unseen MRI images. These results established a useful performance benchmark and motivated the use of transfer learning with VGG16.
 
 ### 4.2 Transfer Learning (Frozen VGG16)
 
@@ -211,7 +208,7 @@ The pretrained VGG16 convolutional base was used as a fixed feature extractor, w
 
 #### Results
 
-The frozen VGG16 model demonstrated limited adaptation to the MRI dataset and showed signs of underfitting, resulting in poor discrimination between the four classes. These findings suggest that the pretrained ImageNet features alone were insufficient for accurate brain tumour classification and that task-specific fine-tuning was required to improve performance.
+The frozen VGG16 model substantially improved classification performance compared with the baseline CNN, demonstrating the benefit of pretrained feature extraction. However, glioma classification remained challenging, suggesting that further adaptation of the pretrained features to the brain MRI dataset was required.
 
 ### 4.3 Fine-Tuning VGG16
 
@@ -221,7 +218,7 @@ To improve adaptation to the MRI dataset, the top convolutional layers of the pr
 
 #### Fine-Tuning Strategy
 
-- Unfreeze the top four convolutional layers of the VGG16 model.
+- Unfreeze the final four layers of the VGG16 model.
 - Fine-tune the network using the Adam optimizer with a learning rate of **1 × 10⁻⁵**.
 - Apply early stopping to reduce the risk of overfitting.
 
@@ -229,7 +226,9 @@ The reduced learning rate enables gradual adaptation of the pretrained weights w
 
 #### Results
 
-Fine-tuning substantially improved multiclass brain MRI classification and overall model generalization, demonstrating the benefit of adapting pretrained features to the target dataset. However, glioma remained the most challenging tumour class to classify, reflecting its intrinsic complexity and heterogeneity.
+Fine-tuning the final four VGG16 layers substantially improved overall classification performance, particularly for meningioma, no-tumour, and pituitary cases. However, glioma recall remained low, indicating that this class continued to be more difficult for the model to identify correctly.
+
+This remaining limitation motivated the additional optimization experiments explored in Section 5.
 
 ## 5. Experimental Model Optimization
 
