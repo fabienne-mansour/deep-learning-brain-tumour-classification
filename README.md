@@ -298,10 +298,6 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final f
 
 **Representative Grad-CAM Examples**
 
-<p align="center">
-    
-</p>
-
 <table align="center">
 <tr>
 <td align="center">
@@ -320,6 +316,7 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final f
 </td>
 </tr>
 </table>
+
 <br>
 
 ### 7.3 Interpretation
