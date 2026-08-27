@@ -38,7 +38,7 @@ This project investigates how different deep learning strategies influence class
 
 ### 1.1 Clinical Motivation 
 
-Brain tumours are among the most complex neurological diseases to diagnose, requiring accurate interpretation of magnetic resonance imaging (MRI) scans to differentiate between tumour types and healthy brain tissue. Recent advances in deep learning have shown significant potential for supporting radiologists by automating image analysis and improving diagnostic reliability.
+Brain tumours are among the most complex neurological diseases to diagnose, requiring accurate interpretation of magnetic resonance imaging (MRI) scans to differentiate between tumour types and healthy brain tissue. Recent advances in deep learning have shown significant potential for supporting radiologists by assisting with image analysis and pattern recognition in medical imaging.
 
 ### 1.2 Project Objective 
 
@@ -122,7 +122,7 @@ Data augmentation was applied to the training set to improve model generalizatio
 - Width and height shifts
 - Horizontal flipping
 
-These transformations expose the model to realistic image variations while preserving the underlying anatomical structures.
+These transformations increase image variability during training while preserving the underlying anatomical structures.
 
 These preprocessing steps ensured that all images were presented in a consistent format before model training. 
 
