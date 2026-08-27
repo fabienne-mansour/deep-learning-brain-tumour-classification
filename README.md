@@ -426,3 +426,9 @@ https://www.cancerimagingarchive.net/collection/yale-brain-mets-longitudinal/
 Although this project focuses on multiclass brain tumour classification using a single public MRI dataset, it connects with broader directions in clinical AI research, where larger datasets, foundation models, explainable AI, and rigorous clinical validation are increasingly important for developing trustworthy clinical decision-support systems.
 
 This project represents one step towards understanding how deep learning and explainable AI can be investigated in brain MRI analysis, while recognising that successful clinical translation requires robust external validation, transparency, diverse clinical data, and close collaboration between AI researchers and healthcare professionals.
+
+## Copyright
+
+© 2026 Fabienne Mansour. All rights reserved.
+
+This repository is shared publicly for portfolio, educational and research demonstration purposes. No permission is granted to reproduce, redistribute, or create derivative works from the code, notebooks, figures, or written content without prior permission.
