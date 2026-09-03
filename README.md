@@ -122,7 +122,7 @@ Data augmentation was applied to the training set to improve model generalizatio
 - Width and height shifts
 - Horizontal flipping
 
-These transformations increase image variability during training while preserving the underlying anatomical structures.
+These transformations were used to increase image variability during training while broadly preserving the underlying anatomical structures.
 
 These preprocessing steps ensured that all images were presented in a consistent format before model training. 
 
