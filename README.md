@@ -70,7 +70,7 @@ The dataset used in this project is the **Brain Tumour MRI Dataset**, publicly a
 
 **Dataset:** [Brain Tumour MRI Dataset (Kaggle)](https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri) 
 
-It contains labelled MRI images representing common brain tumour types together with healthy brain MRI scans, making it suitable for multiclass image classification tasks.
+It contains labelled MRI images representing common brain tumour types together with MRI scans labelled as No Tumour, making it suitable for multiclass image classification tasks.
 
 ### 2.2 Downloading the Dataset
 
@@ -90,7 +90,7 @@ No manual dataset organization is required.
 |:----------|:---------------------|
 | **Glioma Tumour** | Malignant brain tumour |
 | **Meningioma Tumour** | Tumour arising from the meninges |
-| **No Tumour** | Healthy brain MRI |
+| **No Tumour** | MRI labelled as No Tumour |
 | **Pituitary Tumour** | Tumour of the pituitary gland |
 
 These categories represent distinct clinical conditions, making their differentiation relevant to brain MRI analysis. 
@@ -238,7 +238,7 @@ Building on the 4-layer fine-tuned VGG16 model, two additional optimization stra
 
 #### Motivation
 
-Despite the improvements achieved through fine-tuning, glioma remained the most challenging tumour type to classify. Class weighting was explored to place greater emphasis on less represented classes and investigate whether this could improve glioma detection.
+Despite the improvements achieved through fine-tuning, glioma remained the most challenging tumour type to classify. Class weighting was explored to account for the overall class imbalance and investigate whether modifying class contributions to the training loss could improve the model’s poor glioma recall.
 
 #### Implementation
 
