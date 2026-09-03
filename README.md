@@ -101,7 +101,7 @@ These categories represent distinct clinical conditions, making their differenti
 |:------|:------------|---------:|--------:|-------:|
 | Glioma Tumour | Malignant brain tumour | 826 | 100 | 926 |
 | Meningioma Tumour | Tumour arising from the meninges | 822 | 115 | 937 |
-| No Tumour | Healthy brain MRI | 395 | 105 | 500 |
+| No Tumour | MRI labelled as No Tumour | 395 | 105 | 500 |
 | Pituitary Tumour | Tumour of the pituitary gland | 827 | 74 | 901 |
 | **Total** | **All classes** | **2,870** | **394** | **3,264** |
 
