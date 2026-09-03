@@ -321,7 +321,7 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) was applied to the final e
 
 ### 7.3 Interpretation
 
-Grad-CAM shows different attention patterns across the selected MRI examples. The correctly classified meningioma image shows strong activation around the visible tumour region, while the misclassified glioma and pituitary examples show attention away from the main abnormal regions. Notably, the pituitary example was misclassified despite the model showing stronger overall performance for this class, illustrating that class-level performance does not guarantee correct predictions for individual MRI images. These examples highlight both the interpretability of Grad-CAM and the remaining limitations of the model. 
+Grad-CAM shows different attention patterns across the selected MRI examples. The correctly classified meningioma image shows strong activation around the visible tumour region, while the misclassified glioma and pituitary examples show attention away from the main abnormal regions. Notably, the pituitary example was misclassified despite the model showing stronger overall performance for this class, illustrating that class-level performance does not guarantee correct predictions for individual MRI images. These examples show how Grad-CAM can help explore the image regions influencing individual predictions, while also highlighting the remaining limitations of the model.
 
 ### 7.4 Clinical Relevance
 
