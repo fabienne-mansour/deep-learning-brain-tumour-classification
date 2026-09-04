@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or reference this project, please cite it as below."
+title: "Deep Learning for Brain MRI Classification"
+authors:
+  - family-names: "Mansour"
+    given-names: "Fabienne"
+type: software
+repository-code: "https://github.com/fabienne-mansour/deep-learning-brain-tumour-classification"
+keywords:
+  - brain MRI
+  - brain tumour classification
+  - deep learning
+  - transfer learning
+  - VGG16
+  - Grad-CAM
+  - explainable AI
+  - medical imaging
+  - TensorFlow
+  - Keras
