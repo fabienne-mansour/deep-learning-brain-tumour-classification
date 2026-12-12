@@ -109,7 +109,7 @@ The dataset shows a mild class imbalance, with fewer No Tumour samples than the 
 
 ### 2.5 Data Splitting
 
-The dataset was divided into training, validation, and testing subsets. A validation split was used during model training to monitor performance and reduce overfitting, while the independent test set was reserved for the final model evaluation.
+The dataset was divided into training, validation, and testing subsets. A validation split was used during model training to monitor performance and reduce overfitting. The separate testing set was used to evaluate successive model configurations rather than being reserved for a single final evaluation.
 
 ### 2.6 Image Preprocessing and Data Augmentation
 
@@ -345,6 +345,7 @@ Despite the improvements achieved through transfer learning and fine-tuning, thi
 - Glioma remained the most challenging tumour type to classify across the evaluated models, indicating that the current approach was less effective at distinguishing this class.
 - The dataset does not provide the multimodal MRI information typically available in more comprehensive neuroimaging studies (e.g., T1, T2, and FLAIR), limiting the amount of complementary imaging information available to the model.
 - Model performance was evaluated using an internal test set. External validation on independent clinical datasets was beyond the scope of this project.
+- The same internal test set was used to evaluate successive model configurations. As a result, the reported performance may be influenced by repeated evaluation and should be interpreted as exploratory rather than an unbiased final estimate of generalisation.
 - The model performs image-level classification and does not incorporate tumour segmentation, longitudinal imaging, or clinical patient information that could provide additional context for interpretation.
 
 These limitations highlight the importance of larger and more diverse datasets, richer imaging and clinical information, and external validation when developing AI models intended for real-world clinical applications. 
@@ -353,6 +354,7 @@ These limitations highlight the importance of larger and more diverse datasets, 
 
 Several opportunities could further improve the performance and clinical applicability of this project:
 
+- Improve the evaluation strategy by using the training and validation sets for model development, hyperparameter tuning, and model selection, while reserving the test set for a single final evaluation to reduce potential bias in reported performance.
 - Evaluate the models on larger and more diverse multicentre MRI datasets to improve generalization across different clinical settings.
 - Investigate more recent deep learning architectures, such as EfficientNet, DenseNet, and Vision Transformers (ViTs), to enhance feature extraction and classification performance.
 - Explore multimodal MRI data incorporating complementary sequences such as T1, T2, and FLAIR to provide richer imaging information for brain tumour classification.
