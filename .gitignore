@@ -23,3 +23,8 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Kaggle credentials and downloaded dataset
+kaggle.json
+brain-tumor-classification-mri.zip
+brain_tumor_dataset/
